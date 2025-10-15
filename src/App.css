@@ -1,0 +1,94 @@
+/* General Layout */
+.calendar-container {
+  font-family: "Poppins", Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+.year-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Grid for all 12 months */
+.year-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+/* Individual Month Card */
+.month-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 280px;
+}
+
+.month-header {
+  margin: 0 0 10px;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+/* Calendar Grid Inside Each Month */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+/* Date Box */
+.day-box {
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.day-box:hover {
+  background-color: #dfe6e9;
+}
+
+.event-day {
+  background-color: #ffe082;
+  font-weight: 600;
+}
+
+.selected {
+  background-color: #4caf50 !important;
+  color: white;
+  box-shadow: 0 0 5px #4caf50;
+}
+
+/* Event Details */
+.event-details {
+  margin: 30px auto;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  width: 320px;
+  text-align: left;
+}
+
+.event-details h3 {
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.event-details p {
+  margin: 0;
+  color: #555;
+}
+
+.no-event {
+  color: #888;
+  font-style: italic;
+}
